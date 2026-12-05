@@ -61,8 +61,8 @@ window.PORTFOLIO = {
 
   videos: [
     {
-      title: "AI glasses on the golf course",
-      description: "A hands-free, first-person look at AI glasses in a real-world sports setting.",
+      title: "First Ever Prototype for Golf on AI Glasses",
+      description: "Original v1 prototype which eventually became the foundation for our AI Glasses 18Birdies and Arccos work.",
       src: "assets/videos/ai-glasses-golf.mp4",
       poster: "assets/images/ai-glasses-golf-poster.jpg",
       vertical: true,
