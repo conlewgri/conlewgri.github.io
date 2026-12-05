@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Conor Griffiths</title>
+  <meta name="description" content="Projects, videos, and photos from Conor Griffiths' work in AI, wearables, and platform strategy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Conor Griffiths</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html" aria-current="page">Portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow">Portfolio</p>
+        <h1 class="display">Selected <em>work</em>.</h1>
+        <p class="lede" style="margin: 28px 0 40px;">
+          Projects, talks, and moments from my work in AI, wearables, and platform strategy.
+        </p>
+
+        <div class="filters" role="group" aria-label="Filter portfolio">
+          <button class="filter" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="projects" aria-pressed="false">Projects</button>
+          <button class="filter" data-filter="videos" aria-pressed="false">Videos</button>
+          <button class="filter" data-filter="photos" aria-pressed="false">Photos</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-bottom: clamp(64px, 10vw, 120px);">
+      <div class="pf-group" data-group="projects">
+        <h2 class="h2">Projects</h2>
+        <div class="grid grid-3" id="pf-projects"></div>
+      </div>
+
+      <div class="pf-group" data-group="videos">
+        <h2 class="h2">Videos</h2>
+        <div class="grid grid-3" id="pf-videos"></div>
+      </div>
+
+      <div class="pf-group" data-group="photos">
+        <h2 class="h2">Photos</h2>
+        <div class="grid grid-photos" id="pf-photos"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Conor Griffiths</span>
+      <span>
+        <a href="mailto:conor.griffiths139@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/conorgriffiths" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="assets/js/portfolio-data.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
