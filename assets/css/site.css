@@ -273,3 +273,4 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   .hero-grid { grid-template-columns: 1fr; }
   .hero-photo { order: -1; max-width: 280px; }
 }
+.video-frame.vertical { aspect-ratio: 9 / 16; }

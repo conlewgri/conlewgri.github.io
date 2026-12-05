@@ -6,6 +6,7 @@
    • videos: use `youtube` (the video ID, e.g. "dQw4w9WgXcQ"), `vimeo` (the
      numeric ID), or `src` for a file in assets/videos/ (keep files small,
      because GitHub has a 100 MB per-file limit).
+     Add `vertical: true` for portrait (phone/glasses) footage.
    • photos: put image files in assets/images/ and reference them by path.
    Leave `image` / `poster` empty ("") to show a placeholder tile.
    ========================================================================== */
@@ -59,6 +60,13 @@ window.PORTFOLIO = {
   ],
 
   videos: [
+    {
+      title: "AI glasses on the golf course",
+      description: "A hands-free, first-person look at AI glasses in a real-world sports setting.",
+      src: "assets/videos/ai-glasses-golf.mp4",
+      poster: "assets/images/ai-glasses-golf-poster.jpg",
+      vertical: true,
+    },
     // Example entries: replace with your own.
     // { title: "Keynote: the future of AI glasses", description: "Event name, 2026", youtube: "VIDEO_ID" },
     // { title: "Product demo", description: "", src: "assets/videos/demo.mp4", poster: "assets/images/demo-poster.jpg" },

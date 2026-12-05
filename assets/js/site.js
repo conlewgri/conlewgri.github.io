@@ -31,7 +31,7 @@
   function videoCard(v, i) {
     let frame;
     if (v.src) {
-      frame = `<video controls preload="metadata" ${v.poster ? `poster="${esc(v.poster)}"` : ""} src="${esc(v.src)}"></video>`;
+      frame = `<video controls playsinline preload="metadata" ${v.poster ? `poster="${esc(v.poster)}"` : ""} src="${esc(v.src)}"></video>`;
     } else {
       const thumb = v.poster || (v.youtube ? `https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg` : "");
       frame = `<button class="video-poster" data-video="${i}" aria-label="Play ${esc(v.title)}">
@@ -40,7 +40,7 @@
         </button>`;
     }
     return `<article class="card reveal">
-      <div class="video-frame">${frame}</div>
+      <div class="video-frame${v.vertical ? " vertical" : ""}">${frame}</div>
       <div class="card-body">
         <h3 class="h3">${esc(v.title)}</h3>
         ${v.description ? `<p>${esc(v.description)}</p>` : ""}
