@@ -46,17 +46,6 @@ window.PORTFOLIO = {
       link: "",
       featured: true,
     },
-    {
-      title: "AI strategy advisory",
-      org: "Independent",
-      year: "",
-      summary:
-        "Advising startups and enterprise teams on AI strategy, practical adoption, and data-led prioritisation.",
-      tags: ["Enterprise AI", "Advisory", "Data"],
-      image: "",
-      link: "",
-      featured: false,
-    },
   ],
 
   videos: [
